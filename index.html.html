@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Floating Lounge & Fine Dine</title>
+
+<style>
+body{margin:0;font-family:'Segoe UI';background:#0e0e0e;color:#fff}
+nav{display:flex;justify-content:space-between;padding:20px 40px;background:#000}
+nav h2{color:gold}
+nav a{color:white;margin:10px;text-decoration:none}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1555992336-03a23c7b20ee');
+background-size:cover;
+display:flex;justify-content:center;align-items:center;text-align:center;
+}
+.hero h1{font-size:60px;color:gold}
+.btn{background:gold;color:black;padding:12px 25px;border:none;border-radius:25px}
+
+.section{padding:60px;text-align:center}
+
+.card{
+display:inline-block;background:#1a1a1a;margin:15px;padding:20px;
+border-radius:15px;width:220px;transition:.3s
+}
+.card:hover{transform:scale(1.1)}
+
+footer{background:#000;text-align:center;padding:20px}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>🍷 Floating Lounge</h2>
+<div>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#fine">Fine Dine</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Luxury Lounge & Fine Dining</h1>
+<p>Whisky • Beer • Gourmet Cuisine</p>
+<button class="btn">Explore</button>
+</div>
+</section>
+
+<section id="menu" class="section">
+<h2>🍔 Lounge Menu</h2>
+
+<div class="card"><h3>Gourmet Burger</h3><p>₹250</p></div>
+<div class="card"><h3>Margherita Pizza</h3><p>₹400</p></div>
+<div class="card"><h3>Craft Beer</h3><p>₹300</p></div>
+<div class="card"><h3>Aged Whisky</h3><p>₹900</p></div>
+
+</section>
+
+<section id="fine" class="section" style="background:#141414">
+<h2 style="color:gold">🍽️ Fine Dining</h2>
+
+<div class="card"><h3>Grilled Steak</h3><p>₹1200</p></div>
+<div class="card"><h3>Truffle Pasta</h3><p>₹850</p></div>
+<div class="card"><h3>Seafood Platter</h3><p>₹1500</p></div>
+
+</section>
+
+<footer>
+<p>© 2026 Floating Lounge | Manish Mahesh Gaikwad</p>
+</footer>
+
+</body>
+</html>
